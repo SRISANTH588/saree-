@@ -388,7 +388,7 @@ function updatePaymentSettings() {
 }
 
 function editWebsiteNameQuick() {
-    const name = prompt('Website Name:', localStorage.getItem('websiteName') || 'Lakshmi Sarees');
+    const name = prompt('Website Name:', localStorage.getItem('websiteName') || 'Varalakshmi Silks');
     if (name) {
         localStorage.setItem('websiteName', name);
         location.reload();
@@ -635,10 +635,10 @@ window.onload = function() {
         document.getElementById('razorpay-key').value = adminSettings.razorpayKey;
     }
     
-    const websiteName = localStorage.getItem('websiteName') || 'Lakshmi Sarees';
+    const websiteName = localStorage.getItem('websiteName') || 'Varalakshmi Silks';
     document.getElementById('website-name').value = websiteName;
     
-    const welcomeTitle = localStorage.getItem('welcomeTitle') || 'Welcome to Lakshmi Sarees';
+    const welcomeTitle = localStorage.getItem('welcomeTitle') || 'Welcome to Varalakshmi Silks';
     document.getElementById('welcome-title').value = welcomeTitle;
     
     const welcomeSubtitle = localStorage.getItem('welcomeSubtitle') || 'Discover the finest collection of traditional and designer sarees';

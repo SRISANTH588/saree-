@@ -219,7 +219,7 @@ function processPayment(method) {
         key: adminSettings.razorpayKey || 'rzp_test_1234567890',
         amount: paymentAmount * 100,
         currency: 'INR',
-        name: 'Lakshmi Sarees',
+        name: 'Varalakshmi Silks',
         description: method === 'cod' ? 'COD Advance Payment (₹199)' : 'Order Payment',
         image: 'https://via.placeholder.com/100',
         prefill: {

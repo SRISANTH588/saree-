@@ -24,6 +24,13 @@ function handleLogin(event) {
     
     const username = document.getElementById('login-username').value.trim();
     const password = document.getElementById('login-password').value;
+    
+    // Pre-create default user if not exists
+    const users = JSON.parse(localStorage.getItem('users')) || [];
+    if (!users.find(u => u.email === 'bodduananthalakshmi94@gmail.com')) {
+        users.push({ name: 'Lakshmi', phone: '1234567890', email: 'bodduananthalakshmi94@gmail.com', password: 'sasi123', username: 'bodduananthalakshmi94@gmail.com', registeredDate: new Date().toISOString() });
+        localStorage.setItem('users', JSON.stringify(users));
+    }
 
     // Check if admin
     if (username === 'lakshmi' && password === 'sasi123') {
@@ -45,7 +52,6 @@ function handleLogin(event) {
     }
 
     // Check regular users
-    const users = JSON.parse(localStorage.getItem('users')) || [];
     const user = users.find(u => (u.username === username || u.email === username) && u.password === password);
 
     if (user) {

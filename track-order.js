@@ -138,7 +138,7 @@ function loadOrderInfo() {
 
 
 window.onload = function() {
-    const websiteName = localStorage.getItem('websiteName') || 'Lakshmi Sarees';
+    const websiteName = localStorage.getItem('websiteName') || 'Varalakshmi Silks';
     document.querySelectorAll('.logo').forEach(logo => logo.textContent = websiteName);
     document.title = 'Track Order - ' + websiteName;
     loadOrderInfo();

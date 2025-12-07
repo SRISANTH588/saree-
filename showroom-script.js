@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const showroomInfo = JSON.parse(localStorage.getItem('showroomInfo')) || {
-        name: 'Lakshmi Sarees - Main Showroom',
+        name: 'Varalakshmi Silks - Main Showroom',
         address: '123 Saree Street, T Nagar, Chennai - 600017',
         timings: '10:00 AM - 7:00 PM (Monday to Saturday)',
         contact: '+91 1234567890'
